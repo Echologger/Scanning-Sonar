@@ -1,1 +1,1 @@
-# Scanning-Sonar
+# Scanning-Sonar software releases repository
